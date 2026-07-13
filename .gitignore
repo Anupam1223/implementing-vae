@@ -12,6 +12,7 @@ data/processed/
 models/
 MNIST/
 src/wandb/
+models/
 
 # Jupyter
 .ipynb_checkpoints/
