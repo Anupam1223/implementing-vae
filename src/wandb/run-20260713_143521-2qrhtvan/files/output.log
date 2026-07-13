@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/Users/asiwakoti/Desktop/implementingVae/src/train.py", line 48, in <module>
+    for batch_idx, (data, _) in enumerate(train_loader):
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py", line 631, in __next__
+    data = self._next_data()
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py", line 675, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/utils/data/_utils/fetch.py", line 51, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/utils/data/_utils/fetch.py", line 51, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torchvision/datasets/mnist.py", line 142, in __getitem__
+    img = Image.fromarray(img.numpy(), mode="L")
+RuntimeError: Numpy is not available
+Traceback (most recent call last):
+  File "/Users/asiwakoti/Desktop/implementingVae/src/train.py", line 48, in <module>
+    for batch_idx, (data, _) in enumerate(train_loader):
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py", line 631, in __next__
+    data = self._next_data()
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/utils/data/dataloader.py", line 675, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/utils/data/_utils/fetch.py", line 51, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/utils/data/_utils/fetch.py", line 51, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torchvision/datasets/mnist.py", line 142, in __getitem__
+    img = Image.fromarray(img.numpy(), mode="L")
+RuntimeError: Numpy is not available

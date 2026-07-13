@@ -1,0 +1,18 @@
+{"time":"2026-07-13T14:31:11.42802-05:00","level":"INFO","msg":"wandb-core"}
+{"time":"2026-07-13T14:31:11.428651-05:00","level":"INFO","msg":"stream: starting","core version":"0.26.1"}
+{"time":"2026-07-13T14:31:11.49789-05:00","level":"ERROR","msg":"monitor: failed to initialize xpu resource: monitor: could not start wandb-xpu binary: fork/exec /Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/wandb/bin/wandb-xpu: bad CPU type in executable"}
+{"time":"2026-07-13T14:31:11.606154-05:00","level":"INFO","msg":"stream: created new stream","id":"bbftlr6t"}
+{"time":"2026-07-13T14:31:11.606242-05:00","level":"INFO","msg":"handler: started"}
+{"time":"2026-07-13T14:31:11.610209-05:00","level":"INFO","msg":"stream: started"}
+{"time":"2026-07-13T14:31:11.610237-05:00","level":"INFO","msg":"writer: started","stream_id":"bbftlr6t"}
+{"time":"2026-07-13T14:31:11.610319-05:00","level":"INFO","msg":"sender: started"}
+{"time":"2026-07-13T14:31:11.725947-05:00","level":"ERROR","msg":"api: HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2026-07-13T14:31:11.726035-05:00","level":"ERROR","msg":"runupserter: failed to init run","error":"returned error 404: {\"data\":{\"upsertBucket\":null},\"errors\":[{\"message\":\"entity anupamsiwakoti1 not found during upsertBucket\",\"path\":[\"upsertBucket\"]}]}"}
+{"time":"2026-07-13T14:31:11.755747-05:00","level":"ERROR","msg":"sender: uploadConfigFile: runhandle: run not yet initialized"}
+{"time":"2026-07-13T14:31:11.755961-05:00","level":"ERROR","msg":"runfiles: runhandle: run not yet initialized"}
+{"time":"2026-07-13T14:31:11.756084-05:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-07-13T14:31:11.756103-05:00","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-07-13T14:31:11.756118-05:00","level":"INFO","msg":"handler: closed"}
+{"time":"2026-07-13T14:31:11.756218-05:00","level":"INFO","msg":"sender: closed"}
+{"time":"2026-07-13T14:31:11.75623-05:00","level":"INFO","msg":"stream: all finished"}
+{"time":"2026-07-13T14:31:11.796808-05:00","level":"ERROR","msg":"stream: runURL: runhandle: run not yet initialized"}

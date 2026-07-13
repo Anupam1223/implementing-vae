@@ -1,0 +1,13 @@
+repos:
+  - repo: https://github.com/psf/black
+    rev: v24.2.0
+    hooks:
+      - id: black
+        description: "Check for Python syntax errors"
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.3.2
+    hooks:
+      - id: ruff
+        args: [--fix]
+        description: "Check for Python syntax errors and formatting issues"

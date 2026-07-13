@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/Users/asiwakoti/Desktop/implementingVae/src/train.py", line 52, in <module>
+    x_reconstructed_logits, mu, log_var = model(data)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/src/model.py", line 44, in forward
+    z = reparameterize(mu, log_var)
+TypeError: reparameterize() missing 1 required positional argument: 'log_var'
+Traceback (most recent call last):
+  File "/Users/asiwakoti/Desktop/implementingVae/src/train.py", line 52, in <module>
+    x_reconstructed_logits, mu, log_var = model(data)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/src/model.py", line 44, in forward
+    z = reparameterize(mu, log_var)
+TypeError: reparameterize() missing 1 required positional argument: 'log_var'

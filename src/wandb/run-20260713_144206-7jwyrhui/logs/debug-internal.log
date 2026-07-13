@@ -1,0 +1,17 @@
+{"time":"2026-07-13T14:42:07.307137-05:00","level":"INFO","msg":"wandb-core"}
+{"time":"2026-07-13T14:42:07.307579-05:00","level":"INFO","msg":"stream: starting","core version":"0.26.1"}
+{"time":"2026-07-13T14:42:07.324064-05:00","level":"ERROR","msg":"monitor: failed to initialize xpu resource: monitor: could not start wandb-xpu binary: fork/exec /Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/wandb/bin/wandb-xpu: bad CPU type in executable"}
+{"time":"2026-07-13T14:42:07.437815-05:00","level":"INFO","msg":"stream: created new stream","id":"7jwyrhui"}
+{"time":"2026-07-13T14:42:07.448817-05:00","level":"INFO","msg":"handler: started"}
+{"time":"2026-07-13T14:42:07.470497-05:00","level":"INFO","msg":"stream: started"}
+{"time":"2026-07-13T14:42:07.470512-05:00","level":"INFO","msg":"writer: started","stream_id":"7jwyrhui"}
+{"time":"2026-07-13T14:42:07.470554-05:00","level":"INFO","msg":"sender: started"}
+{"time":"2026-07-13T14:42:08.147351-05:00","level":"INFO","msg":"filestream: sending request","total_files":1,"console_offset":0,"console_lines":1}
+{"time":"2026-07-13T14:42:08.347437-05:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-07-13T14:42:08.642975-05:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-07-13T14:42:08.643132-05:00","level":"INFO","msg":"filestream: sending request","total_files":2,"console_offset":1,"console_lines":27,"uploaded_len":5,"complete":true,"exit_code":1}
+{"time":"2026-07-13T14:42:08.830187-05:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-07-13T14:42:08.830637-05:00","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-07-13T14:42:08.830684-05:00","level":"INFO","msg":"handler: closed"}
+{"time":"2026-07-13T14:42:08.830897-05:00","level":"INFO","msg":"sender: closed"}
+{"time":"2026-07-13T14:42:08.830918-05:00","level":"INFO","msg":"stream: all finished"}

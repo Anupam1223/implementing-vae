@@ -1,0 +1,32 @@
+Epoch [1/30] | Loss: 191.6741 | Recon: 177.1513 | KLD: 14.5228
+Epoch [2/30] | Loss: 138.1409 | Recon: 119.6970 | KLD: 18.4439
+Epoch [3/30] | Loss: 127.1803 | Recon: 107.0739 | KLD: 20.1064
+Epoch [4/30] | Loss: 121.3285 | Recon: 99.9882 | KLD: 21.3403
+Epoch [5/30] | Loss: 117.8699 | Recon: 95.6206 | KLD: 22.2494
+Epoch [6/30] | Loss: 115.8062 | Recon: 92.9932 | KLD: 22.8130
+Epoch [7/30] | Loss: 114.3908 | Recon: 91.2111 | KLD: 23.1797
+Epoch [8/30] | Loss: 113.3290 | Recon: 89.8685 | KLD: 23.4605
+Epoch [9/30] | Loss: 112.5471 | Recon: 88.9003 | KLD: 23.6469
+Epoch [10/30] | Loss: 111.8813 | Recon: 88.1082 | KLD: 23.7731
+Epoch [11/30] | Loss: 111.3392 | Recon: 87.4915 | KLD: 23.8477
+Epoch [12/30] | Loss: 110.8866 | Recon: 86.9252 | KLD: 23.9613
+Epoch [13/30] | Loss: 110.5040 | Recon: 86.5151 | KLD: 23.9889
+Epoch [14/30] | Loss: 110.2492 | Recon: 86.1620 | KLD: 24.0872
+Epoch [15/30] | Loss: 109.9450 | Recon: 85.8026 | KLD: 24.1424
+Epoch [16/30] | Loss: 109.6687 | Recon: 85.4704 | KLD: 24.1982
+Epoch [17/30] | Loss: 109.4725 | Recon: 85.2166 | KLD: 24.2560
+Epoch [18/30] | Loss: 109.3055 | Recon: 85.0075 | KLD: 24.2980
+Epoch [19/30] | Loss: 109.1068 | Recon: 84.7541 | KLD: 24.3527
+Epoch [20/30] | Loss: 108.9069 | Recon: 84.5080 | KLD: 24.3989
+Epoch [21/30] | Loss: 108.7688 | Recon: 84.2907 | KLD: 24.4780
+Epoch [22/30] | Loss: 108.6098 | Recon: 84.0815 | KLD: 24.5282
+Epoch [23/30] | Loss: 108.4836 | Recon: 83.9061 | KLD: 24.5775
+Epoch [24/30] | Loss: 108.3697 | Recon: 83.7736 | KLD: 24.5961
+Epoch [25/30] | Loss: 108.2310 | Recon: 83.6235 | KLD: 24.6076
+Epoch [26/30] | Loss: 108.0864 | Recon: 83.4397 | KLD: 24.6466
+Epoch [27/30] | Loss: 108.0036 | Recon: 83.3253 | KLD: 24.6783
+Epoch [28/30] | Loss: 107.9383 | Recon: 83.2574 | KLD: 24.6809
+Epoch [29/30] | Loss: 107.8754 | Recon: 83.1555 | KLD: 24.7199
+Epoch [30/30] | Loss: 107.7558 | Recon: 83.0302 | KLD: 24.7257
+
+✅ Model weights saved successfully to models/vae_checkpoint.pth
