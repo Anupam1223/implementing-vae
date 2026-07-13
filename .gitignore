@@ -1,0 +1,15 @@
+# Python environments
+venv/
+env/
+
+# Cache files
+__pycache__/
+*.pyc
+
+# Data and Models (Keep these out of version control!)
+data/raw/
+data/processed/
+models/
+
+# Jupyter
+.ipynb_checkpoints/
