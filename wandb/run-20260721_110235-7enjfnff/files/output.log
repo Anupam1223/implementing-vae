@@ -1,0 +1,44 @@
+Traceback (most recent call last):
+  File "/Users/asiwakoti/Desktop/implementingVae/src/train.py", line 58, in <module>
+    x_reconstructed_logits, mu, log_var = model(data, c_embedd)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/src/model.py", line 52, in forward
+    mu, log_var = self.encoder(x, c_embedd)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/src/model.py", line 18, in forward
+    mu = self.fc_mu(h_combined)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/linear.py", line 116, in forward
+    return F.linear(input, self.weight, self.bias)
+RuntimeError: mat1 and mat2 shapes cannot be multiplied (128x256 and 128x20)
+Traceback (most recent call last):
+  File "/Users/asiwakoti/Desktop/implementingVae/src/train.py", line 58, in <module>
+    x_reconstructed_logits, mu, log_var = model(data, c_embedd)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/src/model.py", line 52, in forward
+    mu, log_var = self.encoder(x, c_embedd)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/src/model.py", line 18, in forward
+    mu = self.fc_mu(h_combined)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/asiwakoti/Desktop/implementingVae/venv/lib/python3.9/site-packages/torch/nn/modules/linear.py", line 116, in forward
+    return F.linear(input, self.weight, self.bias)
+RuntimeError: mat1 and mat2 shapes cannot be multiplied (128x256 and 128x20)

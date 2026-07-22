@@ -1,0 +1,28 @@
+{
+  "os":  "macOS-15.7.3-x86_64-i386-64bit",
+  "python":  "CPython 3.9.6",
+  "startedAt":  "2026-07-21T16:01:19.403247Z",
+  "program":  "/Users/asiwakoti/Desktop/implementingVae/src/train.py",
+  "codePath":  "src/train.py",
+  "codePathLocal":  "src/train.py",
+  "git":  {
+    "remote":  "git@github.com:Anupam1223/implementing-vae.git",
+    "commit":  "b17208eaea0a84421816c493846e4664e00f2311"
+  },
+  "email":  "anupamsiwakoti1@gmail.com",
+  "root":  "/Users/asiwakoti/Desktop/implementingVae",
+  "host":  "Mac-Pro.local",
+  "executable":  "/Users/asiwakoti/Desktop/implementingVae/venv/bin/python",
+  "cpu_count":  28,
+  "cpu_count_logical":  56,
+  "disk":  {
+    "/":  {
+      "total":  "250685575168",
+      "used":  "208765644800"
+    }
+  },
+  "memory":  {
+    "total":  "412316860416"
+  },
+  "writerId":  "uj9cygk3389f492nmzq38dry0rvlzvl3"
+}

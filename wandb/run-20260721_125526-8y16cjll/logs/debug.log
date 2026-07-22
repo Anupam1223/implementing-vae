@@ -1,0 +1,24 @@
+2026-07-21 12:55:26,093 INFO    MainThread:79509 [wandb_setup.py:_flush():81] Current SDK version is 0.26.1
+2026-07-21 12:55:26,093 INFO    MainThread:79509 [wandb_setup.py:_flush():81] Configure stats pid to 79509
+2026-07-21 12:55:26,093 INFO    MainThread:79509 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-07-21 12:55:26,093 INFO    MainThread:79509 [wandb_init.py:setup_run_log_directory():723] Logging user logs to /Users/asiwakoti/Desktop/implementingVae/wandb/run-20260721_125526-8y16cjll/logs/debug.log
+2026-07-21 12:55:26,093 INFO    MainThread:79509 [wandb_init.py:setup_run_log_directory():724] Logging internal logs to /Users/asiwakoti/Desktop/implementingVae/wandb/run-20260721_125526-8y16cjll/logs/debug-internal.log
+2026-07-21 12:55:26,093 INFO    MainThread:79509 [wandb_init.py:init():850] calling init triggers
+2026-07-21 12:55:26,093 INFO    MainThread:79509 [wandb_init.py:init():855] wandb.init called with sweep_config: {}
+config: {'model': {'input_dim': 784, 'hidden_dim': 128, 'latent_dim': 20, 'conditional_dim': 10}, 'training': {'batch_size': 128, 'learning_rate': 0.001, 'epochs': 30, 'device': 'cpu', 'checkpoint_dir': 'models', 'checkpoint_path': 'models/vae_checkpoint.pth', 'save_model': True, 'model_name': 'vae_model', 'model_version': 'v1.0'}, '_wandb': {}}
+2026-07-21 12:55:26,093 INFO    MainThread:79509 [wandb_init.py:init():898] starting backend
+2026-07-21 12:55:26,934 INFO    MainThread:79509 [wandb_init.py:init():913] sending inform_init request
+2026-07-21 12:55:27,198 INFO    MainThread:79509 [wandb_init.py:init():918] backend started and connected
+2026-07-21 12:55:27,201 INFO    MainThread:79509 [wandb_init.py:init():988] updated telemetry
+2026-07-21 12:55:27,371 INFO    MainThread:79509 [wandb_init.py:init():1011] communicating run to backend with 90.0 second timeout
+2026-07-21 12:55:27,746 INFO    MainThread:79509 [wandb_init.py:init():1056] starting run threads in backend
+2026-07-21 12:55:29,239 INFO    MainThread:79509 [wandb_run.py:_console_start():2554] atexit reg
+2026-07-21 12:55:29,239 INFO    MainThread:79509 [wandb_run.py:_redirect():2403] redirect: wrap_raw
+2026-07-21 12:55:29,239 INFO    MainThread:79509 [wandb_run.py:_redirect():2472] Wrapping output streams.
+2026-07-21 12:55:29,239 INFO    MainThread:79509 [wandb_run.py:_redirect():2495] Redirects installed.
+2026-07-21 12:55:29,253 INFO    MainThread:79509 [wandb_init.py:init():1094] run started, returning control to user process
+2026-07-21 13:00:18,163 INFO    MainThread:79509 [wandb_run.py:_finish():2321] finishing run anupamsiwakoti1-lamar-university/implementing-vae/8y16cjll
+2026-07-21 13:00:18,163 INFO    MainThread:79509 [wandb_run.py:_atexit_cleanup():2520] got exitcode: 0
+2026-07-21 13:00:18,164 INFO    MainThread:79509 [wandb_run.py:_restore():2502] restore
+2026-07-21 13:00:18,165 INFO    MainThread:79509 [wandb_run.py:_restore():2508] restore done
+2026-07-21 13:00:19,125 INFO    MainThread:79509 [wandb_run.py:_footer_sync_info():3889] logging synced files

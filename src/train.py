@@ -32,12 +32,13 @@ input_dim = run_config["model"]["input_dim"]
 hidden_dim = run_config["model"]["hidden_dim"]
 epochs = run_config["training"]["epochs"]
 device = run_config["training"]["device"]
+conditional_dim = run_config["model"]["conditional_dim"]  # Number of classes for conditional VAE
 
 train_losses = []
 recon_losses = []
 kld_losses = []
 
-model = VAE(input_dim=input_dim, hidden_dim=hidden_dim, latent_dim=latent_dim).to(device)
+model = VAE(input_dim=input_dim, hidden_dim=hidden_dim, latent_dim=latent_dim, conditional_dim=conditional_dim).to(device)
 optimizer = optim.Adam(model.parameters(), lr=learning_rate)
 
 for epoch in range(epochs):
@@ -45,11 +46,18 @@ for epoch in range(epochs):
     epoch_recon_loss = 0
     epoch_kld_loss = 0
 
-    for batch_idx, (data, _) in enumerate(train_loader):
+    for batch_idx, (data, labels) in enumerate(train_loader):
+        # 1. Prepare Inputs
         data = data.view(-1, input_dim).to(device)
-        # Training loop
-        # Here you would typically iterate over your DataLoader and perform training steps
-        x_reconstructed_logits, mu, log_var = model(data)
+        
+        # 2. Prepare Condition (c_embedd)
+        # Convert scalar labels (e.g., '5') into one-hot vectors (e.g., [0,0,0,0,0,1,0,0,0,0])
+        c_embedd = torch.nn.functional.one_hot(labels, num_classes=conditional_dim).float().to(device)
+        
+        # 3. Forward Pass with Condition
+        x_reconstructed_logits, mu, log_var = model(data, c_embedd)
+        
+        # Loss calculation remains exactly the same!
         loss = loss_function(x_reconstructed_logits, data, mu, log_var)
 
         # Backward pass and optimization
